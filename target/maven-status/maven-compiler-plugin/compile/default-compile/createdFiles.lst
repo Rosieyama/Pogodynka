@@ -1,0 +1,9 @@
+com\example\demo\WeatherRecord.class
+com\example\demo\WeatherData.class
+com\example\demo\WeatherException.class
+module-info.class
+com\example\demo\WeatherParser.class
+com\example\demo\HelloApplication.class
+com\example\demo\WeatherService.class
+com\example\demo\HelloController.class
+com\example\demo\Launcher.class
