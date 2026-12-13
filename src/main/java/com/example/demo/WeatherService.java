@@ -64,7 +64,6 @@ public class WeatherService {
         return client.sendAsync(request, HttpResponse.BodyHandlers.ofString())
                 .thenApply(this::handleResponse);
     }
-
     private HttpRequest buildRequest() {
         return HttpRequest.newBuilder()
                 .uri(apiUri)
