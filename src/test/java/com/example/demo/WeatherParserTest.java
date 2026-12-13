@@ -18,7 +18,7 @@ class WeatherParserTest {
         parser = new WeatherParser();
     }
 
-    // ==================== Poprawny JSON (klasa równoważności poprawna) ====================
+    // Poprawny JSON
 
     @Test
     @DisplayName("Poprawny JSON: odczyt temperature_2m i wind_speed_10m, formatowanie czasu oraz utworzenie WeatherRecord")
@@ -52,7 +52,7 @@ class WeatherParserTest {
         assertEquals(expectedRecord, result.record());
     }
 
-    // ==================== Wartości brzegowe ====================
+    //Wartości brzegowe
 
     @Test
     @DisplayName("Wartości brzegowe: zerowa prędkość wiatru (0.0 km/h) oraz zerowa temperatura (0.0 °C)")
@@ -133,7 +133,7 @@ class WeatherParserTest {
         assertEquals("0.0", result.record().windSpeed());
     }
 
-    // ==================== Niepoprawny lub niekompletny JSON (klasy negatywne) ====================
+    //Niepoprawny lub niekompletny JSON
 
     @Test
     @DisplayName("Klasa negatywna: brak obiektu 'current' rzuca WeatherException")

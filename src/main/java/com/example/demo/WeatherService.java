@@ -43,7 +43,7 @@ public class WeatherService {
         this.parser = Objects.requireNonNull(parser, "WeatherParser nie może być null.");
         this.apiUri = URI.create(Objects.requireNonNull(apiUrl, "URL API nie może być null."));
         this.city = Objects.requireNonNull(city, "Miejscowość nie może być null.");
-        this.clock = Objects.requireNonNull(clock, "Clock nie może być null.");
+        this.clock = Objects.requireNonNull(clock, "Czas nie może być null.");
     }
 
     public WeatherData fetchWeather() {
@@ -51,8 +51,6 @@ public class WeatherService {
         try {
             HttpResponse<String> response = client.send(request, HttpResponse.BodyHandlers.ofString());
             return handleResponse(response);
-        } catch (WeatherException e) {
-            throw e;
         } catch (InterruptedException e) {
             Thread.currentThread().interrupt();
             throw new WeatherException("Przerwano połączenie z serwerem.", e);
